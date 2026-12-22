@@ -34,6 +34,15 @@ npm run dev
 
 JavaScript, Vite, Canvas 2D, Chart.js. Selenium is set up for browser tests.
 
+## How it works inside
+
+```mermaid
+flowchart LR
+  D["Sample missions<br/>data.js"] --> S["State"] --> R["Router"] --> V["Eleven screens"]
+  V --> E["Events"] --> S
+  Q["Written rules"] --> V
+```
+
 ## Limits
 
 - Data is kept in the browser only. There is no server and no real sign-in.
