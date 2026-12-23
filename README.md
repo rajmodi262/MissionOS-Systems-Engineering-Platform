@@ -46,4 +46,6 @@ flowchart LR
 ## Limits
 
 - Data is kept in the browser only. There is no server and no real sign-in.
-- The browser tests need ChromeDriver and are not part of the automatic build check.
+- **The traceability matrix and the N² matrix are placeholders.** Their cells are filled at random and change on each visit.
+- Changes to requirements and documents are lost when you leave the screen.
+- The browser tests need ChromeDriver and are not part of the automatic build check. Three of the twelve groups still look for old element names and fail.
